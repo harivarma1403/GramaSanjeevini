@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="accentColor">#42A5F5</color>
+    <color name="backgroundLight">#F5F9FF</color>
+    <color name="black">#000000</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="emergencyLightRed">#FFEBEE</color>
+    <color name="emergencyRed">#D32F2F</color>
+    <color name="emergencyRedLight">#FFEBEE</color>
+    <color name="gray">#F5F7FA</color>
+    <color name="primaryColor">#1976D2</color>
+    <color name="primaryDarkColor">#0D47A1</color>
+    <color name="successGreen">#388E3C</color>
+    <color name="surfaceWhite">#FFFFFF</color>
+    <color name="textDark">#1F2937</color>
+    <color name="textGray">#6B7280</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Grama-Sanjeevini</string>
+    <string name="emergency_title">Emergency Stock</string>
+    <string name="gcm_defaultSenderId" translatable="false">123456789012</string>
+    <string name="google_api_key" translatable="false">dummy-api-key</string>
+    <string name="google_app_id" translatable="false">1:123456789012:android:dummyappid123</string>
+    <string name="google_crash_reporting_api_key" translatable="false">dummy-api-key</string>
+    <string name="home_title">Rural Pharmacy Network</string>
+    <string name="project_id" translatable="false">dummy-project-id</string>
+    <string name="search_hint">Search medicines...</string>
+    <style name="Theme.GramaSanjeevini" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/primaryColor</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/primaryDarkColor</item>
+        
+        <item name="colorSecondary">@color/accentColor</item>
+        <item name="colorOnSecondary">@color/white</item>
+        
+        <item name="android:statusBarColor" ns1:targetApi="l">?attr/colorPrimary</item>
+        
+        <item name="android:colorBackground">@color/backgroundLight</item>
+    </style>
+</resources>

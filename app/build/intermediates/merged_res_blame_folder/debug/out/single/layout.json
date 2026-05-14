@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "com.gramasanjeevini.app-mergeDebugResources-4:/layout/fragment_login.xml",
+        "source": "com.gramasanjeevini.app-main-7:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-mergeDebugResources-4:/layout/activity_main.xml",
+        "source": "com.gramasanjeevini.app-main-7:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-mergeDebugResources-4:/layout/fragment_splash.xml",
+        "source": "com.gramasanjeevini.app-main-7:/layout/fragment_splash.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-mergeDebugResources-4:/layout/fragment_emergency.xml",
+        "source": "com.gramasanjeevini.app-main-7:/layout/fragment_emergency.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-mergeDebugResources-4:/layout/fragment_profile.xml",
+        "source": "com.gramasanjeevini.app-main-7:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-mergeDebugResources-4:/layout/fragment_search.xml",
+        "source": "com.gramasanjeevini.app-main-7:/layout/fragment_search.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-mergeDebugResources-4:/layout/item_medicine.xml",
+        "source": "com.gramasanjeevini.app-main-7:/layout/item_medicine.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-mergeDebugResources-4:/layout/fragment_expiry.xml",
+        "source": "com.gramasanjeevini.app-main-7:/layout/fragment_expiry.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-mergeDebugResources-4:/layout/fragment_home.xml",
+        "source": "com.gramasanjeevini.app-main-7:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-mergeDebugResources-4:/layout/fragment_pharmacist.xml",
+        "source": "com.gramasanjeevini.app-main-7:/layout/fragment_pharmacist.xml"
+    }
+]

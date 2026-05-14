@@ -1,0 +1,78 @@
+[
+    {
+        "merged": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-mergeDebugResources-4:\\layout\\fragment_splash.xml",
+        "source": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-main-7:\\layout\\fragment_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-mergeDebugResources-4:\\layout\\fragment_area_selection.xml",
+        "source": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-main-7:\\layout\\fragment_area_selection.xml"
+    },
+    {
+        "merged": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-mergeDebugResources-4:\\layout\\fragment_login.xml",
+        "source": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-main-7:\\layout\\fragment_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-mergeDebugResources-4:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-main-7:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-mergeDebugResources-4:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-main-7:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-mergeDebugResources-4:\\layout\\item_area.xml",
+        "source": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-main-7:\\layout\\item_area.xml"
+    },
+    {
+        "merged": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-mergeDebugResources-4:\\layout\\fragment_emergency.xml",
+        "source": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-main-7:\\layout\\fragment_emergency.xml"
+    },
+    {
+        "merged": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-mergeDebugResources-4:\\layout\\item_medicine.xml",
+        "source": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-main-7:\\layout\\item_medicine.xml"
+    },
+    {
+        "merged": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-mergeDebugResources-4:\\layout\\dialog_add_location.xml",
+        "source": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-main-7:\\layout\\dialog_add_location.xml"
+    },
+    {
+        "merged": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-mergeDebugResources-4:\\layout\\fragment_expiry.xml",
+        "source": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-main-7:\\layout\\fragment_expiry.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-mergeDebugResources-4:/layout/dialog_add_medicine.xml",
+        "source": "com.gramasanjeevini.app-main-7:/layout/dialog_add_medicine.xml"
+    },
+    {
+        "merged": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-mergeDebugResources-4:\\layout\\item_village.xml",
+        "source": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-main-7:\\layout\\item_village.xml"
+    },
+    {
+        "merged": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-mergeDebugResources-4:\\layout\\fragment_edit_profile.xml",
+        "source": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-main-7:\\layout\\fragment_edit_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-mergeDebugResources-4:\\layout\\fragment_village_selection.xml",
+        "source": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-main-7:\\layout\\fragment_village_selection.xml"
+    },
+    {
+        "merged": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-mergeDebugResources-4:\\layout\\fragment_search.xml",
+        "source": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-main-7:\\layout\\fragment_search.xml"
+    },
+    {
+        "merged": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-mergeDebugResources-4:\\layout\\fragment_pharmacist.xml",
+        "source": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-main-7:\\layout\\fragment_pharmacist.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-mergeDebugResources-4:/layout/item_medicine.xml",
+        "source": "com.gramasanjeevini.app-main-7:/layout/item_medicine.xml"
+    },
+    {
+        "merged": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-mergeDebugResources-4:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-main-7:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-mergeDebugResources-4:\\layout\\dialog_add_medicine.xml",
+        "source": "C:\\Users\\hariv\\.gradle\\daemon\\8.7\\com.gramasanjeevini.app-main-7:\\layout\\dialog_add_medicine.xml"
+    }
+]

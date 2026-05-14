@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accentColor">#81C784</color>
+    <color name="black">#000000</color>
+    <color name="emergencyLightRed">#FFEBEE</color>
+    <color name="emergencyRed">#D32F2F</color>
+    <color name="gray">#F5F5F5</color>
+    <color name="primaryColor">#4CAF50</color>
+    <color name="primaryDarkColor">#388E3C</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Grama-Sanjeevini</string>
+    <string name="emergency_title">Emergency Stock</string>
+    <string name="gcm_defaultSenderId" translatable="false">123456789012</string>
+    <string name="google_api_key" translatable="false">dummy-api-key</string>
+    <string name="google_app_id" translatable="false">1:123456789012:android:dummyappid123</string>
+    <string name="google_crash_reporting_api_key" translatable="false">dummy-api-key</string>
+    <string name="home_title">Rural Pharmacy Network</string>
+    <string name="project_id" translatable="false">dummy-project-id</string>
+    <string name="search_hint">Search medicines...</string>
+    <style name="Theme.GramaSanjeevini" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primaryColor</item>
+        <item name="colorPrimaryVariant">@color/primaryDarkColor</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accentColor</item>
+        <item name="colorError">@color/emergencyRed</item>
+    </style>
+</resources>

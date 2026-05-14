@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Grama-Sanjeevini</string>
+    <string name="search_hint">Search medicines...</string>
+    <string name="emergency_title">Emergency Stock</string>
+    <string name="home_title">Rural Pharmacy Network</string>
+</resources>

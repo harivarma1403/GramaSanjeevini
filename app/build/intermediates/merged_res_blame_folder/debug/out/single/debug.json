@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.gramasanjeevini.app-merged_res-5:/layout_activity_main.xml.flat",
+        "source": "com.gramasanjeevini.app-main-7:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-merged_res-5:/layout_item_medicine.xml.flat",
+        "source": "com.gramasanjeevini.app-main-7:/layout/item_medicine.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-merged_res-5:/layout_fragment_emergency.xml.flat",
+        "source": "com.gramasanjeevini.app-main-7:/layout/fragment_emergency.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-merged_res-5:/layout_fragment_search.xml.flat",
+        "source": "com.gramasanjeevini.app-main-7:/layout/fragment_search.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-merged_res-5:/layout_fragment_pharmacist.xml.flat",
+        "source": "com.gramasanjeevini.app-main-7:/layout/fragment_pharmacist.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-merged_res-5:/layout_fragment_splash.xml.flat",
+        "source": "com.gramasanjeevini.app-main-7:/layout/fragment_splash.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-merged_res-5:/navigation_nav_graph.xml.flat",
+        "source": "com.gramasanjeevini.app-main-7:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-merged_res-5:/layout_fragment_profile.xml.flat",
+        "source": "com.gramasanjeevini.app-main-7:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-merged_res-5:/layout_fragment_login.xml.flat",
+        "source": "com.gramasanjeevini.app-main-7:/layout/fragment_login.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-merged_res-5:/layout_fragment_expiry.xml.flat",
+        "source": "com.gramasanjeevini.app-main-7:/layout/fragment_expiry.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-merged_res-5:/layout_fragment_home.xml.flat",
+        "source": "com.gramasanjeevini.app-main-7:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.gramasanjeevini.app-merged_res-5:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.gramasanjeevini.app-main-7:/menu/bottom_nav_menu.xml"
+    }
+]
